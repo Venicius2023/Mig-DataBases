@@ -2,7 +2,7 @@ package main
 
 import ( "fmt"
          "log"
-         "mig-databases/internal/migrar" 
+         "mig-databases/migrar" 
 )
 
 func main () {
